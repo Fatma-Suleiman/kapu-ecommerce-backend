@@ -37,7 +37,7 @@ Returns a list of products.
       "stars": "number",
       "count": "number"
     },
-    "priceCents": "number",
+    "priceKshs": "number",
     "keywords": ["string"]
   }
 ]
@@ -55,7 +55,7 @@ Returns a list of all delivery options.
   {
     "id": "string",
     "deliveryDays": "number",
-    "priceCents": "number",
+    "priceKshs": "number",
     // Only included when expand=estimatedDeliveryTime
     "estimatedDeliveryTimeMs": "number"
   }

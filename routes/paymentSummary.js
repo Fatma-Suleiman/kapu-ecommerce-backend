@@ -15,8 +15,8 @@ router.get('/', async (req, res) => {
     const product = await Product.findByPk(item.productId);
     const deliveryOption = await DeliveryOption.findByPk(item.deliveryOptionId);
     totalItems += item.quantity;
-    productCostCents += product.priceCents * item.quantity;
-    shippingCostCents += deliveryOption.priceCents;
+    productCostCents += product.priceKshs * item.quantity;
+    shippingCostCents += deliveryOption.priceKshs;
   }
 
   const totalCostBeforeTaxCents = productCostCents + shippingCostCents;
